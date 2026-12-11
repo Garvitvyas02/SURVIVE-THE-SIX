@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Level 2: The Freezing Night | SURVIVE THE SIX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-2">
+
+  <header class="site-header">
+    <a class="logo" href="index.html">SURVIVE THE SIX</a>
+    <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section>
+      <p class="level-tag">Level 2 / 6 - Difficulty: Very Hard</p>
+      <h1 class="level-title">The Freezing Night</h1>
+      <ol class="progress" aria-label="Progress: level 2 of 6">
+        <li class="done">Level 1</li>
+        <li class="current">Level 2</li>
+        <li>Level 3</li>
+        <li>Level 4</li>
+        <li>Level 5</li>
+        <li>Level 6</li>
+      </ol>
+    </section>
+
+    <form class="card" action="#">
+      <p class="situation"><strong>Situation:</strong> You are lost in a cold, wet forest at dusk. You are soaked and shivering, and you have a lighter, a knife and half a bottle of water. Tonight will fall below freezing. What is the best order of priorities?</p>
+
+      <input class="choice" type="radio" name="answer" id="a">
+      <input class="choice" type="radio" name="answer" id="b">
+      <input class="choice" type="radio" name="answer" id="c">
+      <input class="choice" type="radio" name="answer" id="d">
+
+      <div class="options">
+        <label for="a"><span class="letter">A</span>Find food first, then water, then build a fire and shelter.</label>
+        <label for="b"><span class="letter">B</span>Find a stream and drink freely, then search for food before dark.</label>
+        <label for="c"><span class="letter">C</span>Keep walking through the night to stay warm and find a road.</label>
+        <label for="d"><span class="letter">D</span>Protect yourself from the cold first: build an insulated shelter off the wet ground, make a fire and dry out, then deal with water and food.</label>
+      </div>
+
+      <div class="feedback wrong fb-a">
+        <h3>Wrong choice.</h3>
+        <p>The cold got to you before you could find a way to warm up.</p>
+        <a class="btn btn-red" href="gameover.html">Face the Consequences</a>
+      </div>
+      <div class="feedback wrong fb-b">
+        <h3>Wrong choice.</h3>
+        <p>The cold got to you before you could find a way to warm up.</p>
+        <a class="btn btn-red" href="gameover.html">Face the Consequences</a>
+      </div>
+      <div class="feedback wrong fb-c">
+        <h3>Wrong choice.</h3>
+        <p>The cold got to you before you could find a way to warm up.</p>
+        <a class="btn btn-red" href="gameover.html">Face the Consequences</a>
+      </div>
+      <div class="feedback right fb-d">
+        <h3>Correct!</h3>
+        <p>In the cold, hypothermia kills faster than thirst or hunger. Shelter and warmth come first.</p>
+        <a class="btn btn-green" href="level3.html">Go to Level 3</a>
+      </div>
+    </form>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>SURVIVE THE SIX</p>
+  </footer>
+
+</body>
+</html>

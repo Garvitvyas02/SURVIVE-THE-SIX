@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Level 5: The Triage Test | SURVIVE THE SIX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-5">
+
+  <header class="site-header">
+    <a class="logo" href="index.html">SURVIVE THE SIX</a>
+    <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section>
+      <p class="level-tag">Level 5 / 6 - Difficulty: Nightmare</p>
+      <h1 class="level-title">The Triage Test</h1>
+      <ol class="progress" aria-label="Progress: level 5 of 6">
+        <li class="done">Level 1</li>
+        <li class="done">Level 2</li>
+        <li class="done">Level 3</li>
+        <li class="done">Level 4</li>
+        <li class="current">Level 5</li>
+        <li>Level 6</li>
+      </ol>
+    </section>
+
+    <form class="card" action="#">
+      <p class="situation"><strong>Situation:</strong> Five of you are lost. One person has a deep leg wound that is bleeding heavily. Another has a possible broken ankle, and a third is dehydrated. You have one first-aid kit, 2 litres of water and a rescue beacon. What do you do first?</p>
+
+      <input class="choice" type="radio" name="answer" id="a">
+      <input class="choice" type="radio" name="answer" id="b">
+      <input class="choice" type="radio" name="answer" id="c">
+      <input class="choice" type="radio" name="answer" id="d">
+
+      <div class="options">
+        <label for="a"><span class="letter">A</span>Splint the broken ankle first because it will slow the group.</label>
+        <label for="b"><span class="letter">B</span>Give the dehydrated person the water first, because dehydration affects the most people.</label>
+        <label for="c"><span class="letter">C</span>Control the heavy bleeding right away with firm pressure or a tourniquet, switch on the beacon, then treat the ankle and share the water in small amounts.</label>
+        <label for="d"><span class="letter">D</span>Send the two healthy people to walk for help, and keep the beacon off to save its battery.</label>
+      </div>
+
+      <div class="feedback wrong fb-a">
+        <h3>Wrong choice.</h3>
+        <p>The most serious injury was not treated in time.</p>
+        <a class="btn btn-red" href="gameover.html">Face the Consequences</a>
+      </div>
+      <div class="feedback wrong fb-b">
+        <h3>Wrong choice.</h3>
+        <p>The most serious injury was not treated in time.</p>
+        <a class="btn btn-red" href="gameover.html">Face the Consequences</a>
+      </div>
+      <div class="feedback right fb-c">
+        <h3>Correct!</h3>
+        <p>Life-threatening bleeding is treated first. Then call for rescue, then treat the other needs.</p>
+        <a class="btn btn-green" href="level6.html">Go to Level 6</a>
+      </div>
+      <div class="feedback wrong fb-d">
+        <h3>Wrong choice.</h3>
+        <p>The most serious injury was not treated in time.</p>
+        <a class="btn btn-red" href="gameover.html">Face the Consequences</a>
+      </div>
+    </form>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>SURVIVE THE SIX</p>
+  </footer>
+
+</body>
+</html>

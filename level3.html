@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Level 3: The Hotel Fire | SURVIVE THE SIX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-3">
+
+  <header class="site-header">
+    <a class="logo" href="index.html">SURVIVE THE SIX</a>
+    <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section>
+      <p class="level-tag">Level 3 / 6 - Difficulty: Expert</p>
+      <h1 class="level-title">The Hotel Fire</h1>
+      <ol class="progress" aria-label="Progress: level 3 of 6">
+        <li class="done">Level 1</li>
+        <li class="done">Level 2</li>
+        <li class="current">Level 3</li>
+        <li>Level 4</li>
+        <li>Level 5</li>
+        <li>Level 6</li>
+      </ol>
+    </section>
+
+    <form class="card" action="#">
+      <p class="situation"><strong>Situation:</strong> You are on the 12th floor of a hotel. An alarm is ringing, smoke is coming under your door, and the door handle is hot. What is the safest action?</p>
+
+      <input class="choice" type="radio" name="answer" id="a">
+      <input class="choice" type="radio" name="answer" id="b">
+      <input class="choice" type="radio" name="answer" id="c">
+      <input class="choice" type="radio" name="answer" id="d">
+
+      <div class="options">
+        <label for="a"><span class="letter">A</span>Open the door a little to check, then run through the smoke to the stairs.</label>
+        <label for="b"><span class="letter">B</span>Keep the door closed, seal the gaps with wet towels, call emergency services with your room number, signal from the window and stay low.</label>
+        <label for="c"><span class="letter">C</span>Break the window and climb down to a lower balcony.</label>
+        <label for="d"><span class="letter">D</span>Use the elevator to get out as fast as possible.</label>
+      </div>
+
+      <div class="feedback wrong fb-a">
+        <h3>Wrong choice.</h3>
+        <p>Opening the door or leaving the room let the fire and smoke reach you.</p>
+        <a class="btn btn-red" href="gameover.html">Face the Consequences</a>
+      </div>
+      <div class="feedback right fb-b">
+        <h3>Correct!</h3>
+        <p>A hot door means fire on the other side. Seal the room, call for help and wait to be found.</p>
+        <a class="btn btn-green" href="level4.html">Go to Level 4</a>
+      </div>
+      <div class="feedback wrong fb-c">
+        <h3>Wrong choice.</h3>
+        <p>Opening the door or leaving the room let the fire and smoke reach you.</p>
+        <a class="btn btn-red" href="gameover.html">Face the Consequences</a>
+      </div>
+      <div class="feedback wrong fb-d">
+        <h3>Wrong choice.</h3>
+        <p>Opening the door or leaving the room let the fire and smoke reach you.</p>
+        <a class="btn btn-red" href="gameover.html">Face the Consequences</a>
+      </div>
+    </form>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>SURVIVE THE SIX</p>
+  </footer>
+
+</body>
+</html>
